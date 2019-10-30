@@ -8,11 +8,12 @@ proprietary technology.  If you are interested in experimenting with, or licensi
 please contact us at [craterdog@gmail.com](mailto:craterdog@gmail.com)._
 
 ### Example Flows
-The HSM prototype was designed to appear to run synchronously even though the bluetooth protocol
-that it uses to receive requests is an asynchronous protocol.  To achieve this the HSM prototype
-maintains a global state.  If the mobile device sends a second request without waiting for the
-result of the first request, an error will occur.  This is not the most efficient way to design
-the protocol but it makes it simpler and is sufficient for a prototype.
+The [HSM protocol](Binary-Protocol) was designed to appear to run synchronously even though the
+underlying bluetooth protocol that it uses to receive requests is an asynchronous protocol.  To
+achieve this the HSM prototype maintains a [global state](State-Machine).  If the mobile device
+sends a second request without waiting for the result of the first request, an error will occur.
+This is not the most efficient way to design the protocol but it makes it simpler and is sufficient
+for a prototype.
 
 #### Synchronous Client Flow
 A client program running on a laptop, for instance, would likely be synchronous in nature.  It
