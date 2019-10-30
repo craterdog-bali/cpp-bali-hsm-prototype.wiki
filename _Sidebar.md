@@ -1,5 +1,5 @@
  * [Project Overview](Home)
- * [Installation](Installation)
+ * [Getting Started](Getting-Started)
  * [State Machine](State-Machine)
  * [Binary Protocol](Binary-Protocol)
  * [Example Flows](Example-Flows)
