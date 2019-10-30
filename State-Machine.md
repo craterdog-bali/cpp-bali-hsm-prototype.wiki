@@ -8,7 +8,9 @@ proprietary technology.  If you are interested in experimenting with, or licensi
 please contact us at [craterdog@gmail.com](mailto:craterdog@gmail.com)._
 
 ### State Machine
-The hardware security module (HSM) implemented by the HSM prototype defines a simple state machine consisting of the three possible state in which the HSM may be at any given time as well as the transitions between states caused by each type of request.
+The hardware security module (HSM) implemented by the HSM prototype defines a simple state machine
+consisting of the three possible state in which the HSM may be at any given time as well as the
+transitions between states caused by each type of request.
 
 ![State Machine](docs/images/StateMachine.png)
 
@@ -28,11 +30,20 @@ The six possible request types include the following:
  * _Valid Signature?_ - Return whether or not a digital signature can be validated using a public key.
 
 #### Key Rotation
-Special attention should be paid to the concept of rotating the key pairs. Each key pair is good for signing about 100 byte arrays before it has "leaked" enough information to make calculating the private key a remote possibility. So in general, it is best to rotate the keys about every 100 signing requests. The process of rotating the keys takes several steps:
+Special attention should be paid to the concept of rotating the key pairs. Each key pair is good
+for signing about 100 byte arrays before it has "leaked" enough information to make calculating
+the private key a remote possibility. So in general, it is best to rotate the keys about every
+100 signing requests. The process of rotating the keys takes several steps:
  1. Save the existing key pair.
  1. Generate a new key pair and return the new public key to the mobile device.
- 1. The mobile device embeds the new public key in a public certificate that contains a citation to the public certificate for the previous key pair.
+ 1. The mobile device embeds the new public key in a public certificate that contains a citation
+to the public certificate for the previous key pair.
  1. The HSM digitally signs the new public certificate using the **previous** private key.
  1. The mobile device publishes the new public certificate to the cloud.
+ 1. The HSM forgets the previous private key.
 
-This process ensures that each public certificate can be validated using the previous public certificate in the chain. It adds some complexity by requiring a third state in the state machine (Two Key Pairs), but is well worth the added security and auditablility.
+This process ensures that each public certificate can be validated using the previous public
+certificate in the chain. It adds some complexity by requiring a third state in the state
+machine (Two Key Pairs), but is well worth the added security and auditablility.  The follow
+sequence diagram shows this process.
+![Sequence Diagram](docs/images/RotateKeys.png)
