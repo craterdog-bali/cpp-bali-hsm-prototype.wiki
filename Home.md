@@ -58,4 +58,4 @@ that is being used by the applications to digitally sign things is safe.  The pr
 reside anywhere and therefore cannot be stolen.
 
 To dive in deeper on the parts of the prototype that interest you most, click on links listed in
-the side bar in the upper right corner [↗️](#Welcome) of this page.
+the side bar in the upper right corner [↗️](#Proprietary-Technology) of this page.
