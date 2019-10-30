@@ -1,0 +1,53 @@
+![Logo](docs/images/CraterDogLogo.png)
+
+### _Proprietary Technology_
+_The technology and source code in this project are for reference purposes only.  They are protected
+by US Patent 9,853,813 and any use of either without a license from Crater Dog Technologies™ will
+be deemed an infringement of the patent.  Crater Dog Technologies™ retains full ownership of this
+proprietary technology.  If you are interested in experimenting with, or licensing the technology,
+please contact us at [craterdog@gmail.com](mailto:craterdog@gmail.com)._
+
+### Use Cases
+There are many possible applications of the Crater Dog Technologies™
+[Wearable Identity System™](https://craterdog.com/Identity.html). Here are a few of the more
+interesting ones:
+ * [Automatically Unlock a Mobile Device or Laptop](#Automatically-Unlock-a-Mobile-Device-or-Laptop)
+ * [Automatically Unlock a Door](#Automatically-Unlock-a-Door)
+ * [Log a Browser into a Website](#Log-a-Browser-into-a-Website)
+ * [Pay a Merchant at a Brick and Mortar Store](#Pay-a-Merchant-at-a-Brick-and-Mortar-Store)
+ * [Perform a Financial Transaction with a Bank](#Perform-a-Financial-Transaction-with-a-Bank)
+ * [Notary a Legal Document](#Notarize-a-Legal-Document)
+
+#### Automatically Unlock a Mobile Device or Laptop
+Most users today rely on passwords, PINs, and/or
+[multi-factor authentication](https://en.wikipedia.org/wiki/Multi-factor_authentication)
+(aka MFA) techniques to unlock their various devices. This approach is both time consuming and
+error prone. The passwords and PINs are easily stolen and even biometric MFA techniques like
+fingerprint recognition may be [spoofed](https://srlabs.de/bites/spoofing-fingerprints/). Using
+the HSM prototype as part of the Crater Dog Technologies™ Wearable Identity System™ makes existing
+authentication mechanisms obsolete. This can be accomplished as follows:
+ 1. The user wakes up their mobile device or laptop computer by pressing a button or opening the lid.
+ 1. The device's operating system sends a digital signing request to the wearable HSM device including
+a login request to be signed and the mobile key.
+ 1. The wearable device reconstructs the private key using the mobile key and its own wearable key.
+ 1. The wearable device digitally signs the login request using the private key and then throws
+away the private key.
+ 1. The wearable device returns the signed login request to the operating system of the mobile
+device or laptop.
+ 1. The operating system downloads from the Bali Nebula™ the public certificate associated with the
+wearable device and uses it to validate the digital signature on the returned login request.
+ 1. If the signature is valid and the user is authorized to have access to the device, the
+ operating system unlocks the device.
+
+ Notice that the user did not have to do anything to authenticate herself, it all happened
+ automatically.
+
+#### Automatically Unlock a Door
+
+#### Log a Browser into a Website
+
+#### Pay a Merchant at a Brick and Mortar Store
+
+#### Perform a Financial Transaction with a Bank
+
+#### Notary a Legal Document

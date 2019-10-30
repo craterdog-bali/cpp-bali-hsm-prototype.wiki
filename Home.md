@@ -8,25 +8,35 @@ proprietary technology.  If you are interested in experimenting with, or licensi
 please contact us at [craterdog@gmail.com](mailto:craterdog@gmail.com)._
 
 ### Welcome
-You have arrived at the Bali Nebula™ _hardware security module_ (HSM) prototype project.  It is a
-working prototype of the **wearable** part of the Crater Dog Technologies™
-[Wearable Identity System](https://craterdog.com/Identity.html).  This project provides a C++
-implementation of a **prototype** hardware security module (HSM) that can be uploaded to an
-[Adafruit BLE nRF52 Feather Board](https://www.adafruit.com/product/3406).  The HSM would be
-embedded in a wearable device like a ring, pendant or fob.
+You have arrived at the Bali Nebula™
+[hardware security module](https://en.wikipedia.org/wiki/Hardware_security_module) (HSM) prototype
+project.  It is a working prototype of the **wearable** part of the Crater Dog Technologies™
+[Wearable Identity System™](https://craterdog.com/Identity.html).  This project provides C++ code
+that can be uploaded to an [Adafruit BLE nRF52 feather board](https://www.adafruit.com/product/3406)
+to create the **prototype** hardware security module (code named "ArmorD™"). A hardened production
+version of ArmorD could then be embedded in a wearable device like a ring, pendant or fob.
 
 ### Overview
-The HSM provides a [patented](https://patents.google.com/patent/US9853813) way to protect a private
-key that can be used by a mobile device to digitally sign any byte stream. This allows the
-user of applications running on the mobile device to safely perform a multitude of security
-sensitive tasks including:
+[Public-private key cryptography](https://en.wikipedia.org/wiki/Public-key_cryptography) is used by
+computer systems everywhere to ensure that they are "who" they claim to be and to keep the
+communications with those systems confidential. But the security of this approach depends on
+preventing the private key from being stolen. For systems that are running in a physically secure
+environment like the cloud, this is no problem. But what about mobile devices which may be lost or
+stolen and the private key with them?
+
+The prototype HSM that is implemented by this project provides a
+[patented](https://patents.google.com/patent/US9853813) mechanism to protect a private key in a way
+that permits a mobile device to digitally sign any reasonably sized byte stream (<10K bytes). This
+allows the user of applications running on the mobile device to safely perform a multitude of
+security related tasks including:
  * _Automatically unlocking their mobile device or laptop_
- * _Logging the user into a web site without the use of a password or two factor authentication_
+ * _Logging the user into a website without the use of a password or two factor authentication_
  * _Authorizing a business transaction with a merchant either at a brick and mortar store or online_
  * _Signing a legal contract in a way that cannot be forged or tampered with_
 
-What makes this HSM special is the fact that neither the HSM nor the mobile device maintains the
-private key, so if either one of them is lost or stolen, the private key cannot be compromised.
+What makes this approach special is the fact that neither the HSM nor the mobile device maintains
+the private key, so if either one of them is lost or stolen, the private key cannot be compromised.
+In fact, **the private key is never actually stored anywhere**.
 
 ### Cryptographic Operations
 The HSM provides the following simple low level cryptographic operations that can be used to
