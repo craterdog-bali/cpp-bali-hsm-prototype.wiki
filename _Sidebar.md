@@ -1,5 +1,6 @@
  * [Project Overview](Home)
  * [Installation](Installation)
  * [State Machine](State-Machine)
- * [Example Flow](Example-Flow)
+ * [Binary Protocol](Binary-Protocol)
+ * [Example Flows](Example-Flows)
  * [Hacking Challenge](Hacking-Challenge)

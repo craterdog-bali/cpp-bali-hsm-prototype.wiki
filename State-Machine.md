@@ -1,69 +1,38 @@
 ![Logo](docs/images/CraterDogLogo.png)
 
-### Welcome
-You have arrived at version 2 of the _Bali Component Framework™_ project. If you are a "bottom-up"
-type learner, you have come to the right place. If not, maybe start
-[here](https://github.com/craterdog-bali/js-bali-nebula-api/wiki) instead, or iterate between
-the two. The Bali Component Framework™ provides the foundation for the _Bali Nebula™_ cloud-based
-operating system. Version 2 is the first stable version of the framework and is ready for general
-use. There are likely some bugs remaining in the framework so watch for _minor releases_ which fix
-bugs and add functionality, and for _emergency bug patches_. Minor releases (e.g. v2.x) and
-emergency bug patches (e.g. v2.x.y) should **never break** the public interface for the framework.
-![Pyramid](docs/images/BaliPyramid.png)
+### _Proprietary Technology_
+_The technology and source code in this project are for reference purposes only.  They are protected
+by US Patent 9,853,813 and any use of either without a license from Crater Dog Technologies™ will
+be deemed an infringement of the patent.  Crater Dog Technologies™ retains full ownership of this
+proprietary technology.  If you are interested in experimenting with, or licensing the technology,
+please contact us at [craterdog@gmail.com](mailto:craterdog@gmail.com)._
 
-The framework provides a rich set of JavaScript based _components_ and _utilities_
-that can be used to model structured information and processes. A component representing such
-information may then be exported as a _document_ string containing
-[_Bali Document Notation™_](Document-Notation).
+### State Machine
+The hardware security module (HSM) implemented by the HSM prototype defines a simple state machine consisting of the three possible state in which the HSM may be at any given time as well as the transitions between states caused by each type of request.
 
-### An Example Document
-To whet your appetite, here is a short example document that demonstrates the use of some of the
-more common component types available in the framework:
-```
-[
-    $transactionId: #LYZ6PJ9GBABSF18MQMBSJDV7KAPV4MS7
-    $timestamp: <2017-12-30T17:38:35.726>(
-        $city: "Madrid"
-        $country: "Spain"
-    )
-    $consumer: [
-        $accountId: #SFNYCS6WTNCAVQ43DDS9HQJQX2A1XAPZ
-        $email: <mailto:jane.smith@gmail.com>
-    ]
-    $merchant: [
-        $accountId: #GYR0D0N7D7RGLAMM50TA7YYP9TRCYFF0
-        $name: "Cool Deals R Us"
-    ]
-    $items: [
-        [
-            $name: "Hover Board"
-            $version: v2.65
-            $quantity: 1
-            $price: 142($currency: $USD)
-        ]
-        [
-            $name: "Hover Battery Packs"
-            $version: v15.3.7
-            $quantity: 2
-            $price: 16($currency: $USD)
-        ]
-    ]
-    $tax: 10.77($currency: $EUR)
-    $total: 184.77($currency: $EUR)
-]($type: /acme/accounting/Transaction/v3.4)
-```
+![State Machine](docs/images/StateMachine.png)
 
-The document itself is fairly straight forward. It captures the transaction information associated
-with a payment from a consumer to a merchant. The example has been overly simplified but it gives
-you the gist of the rich component types available from the Bali Component Framework™ via their
-corresponding [_Bali Document Notation™_](Document-Notation) representation.
+#### States
+The three states include the following:
+ * _No Key Pairs_ - There are currently no key pairs stored on the HSM.
+ * _One Key Pair_ - A key pair has been generated and is ready to use.
+ * _Two Key Pairs_ - The HSM is in the middle of rotating the current key pair.
 
-### In Summary
-The Bali Component Framework™ is a bit like [JSON](https://www.json.org/) on steroids. It supports
-a much richer set of primitive elements and collection classes (20 types in all) compared with
-JSON's five total types. And just as JavaScript extends JSON to support functions, the Bali
-Component Framework™ provides a rich set of procedural constructs that make managing the components
-in the cloud simple and secure.
+#### Request Types
+The six possible request types include the following:
+ * _Generate Keys_ - Generate a new key pair and return the new public key.
+ * _Rotate Keys_ - Save the existing key pair, generate a new pair and return the new public key.
+ * _Erase Keys_ - Erase all key pairs from the hardware security module (HSM).
+ * _Digest Bytes_ - Generate and return a SHA512 digest of an array of bytes.
+ * _Sign Bytes_ - Digitally sign an array of bytes using the private key and return the digital signature.
+ * _Valid Signature?_ - Return whether or not a digital signature can be validated using a public key.
 
-To dive in deeper on the parts of the framework that interest you most, click on links listed in
-the side bar in the upper right corner [↗️](#Welcome) of this page.
+#### Key Rotation
+Special attention should be paid to the concept of rotating the key pairs. Each key pair is good for signing about 100 byte arrays before it has "leaked" enough information to make calculating the private key a remote possibility. So in general, it is best to rotate the keys about every 100 signing requests. The process of rotating the keys takes several steps:
+ 1. Save the existing key pair.
+ 1. Generate a new key pair and return the new public key to the mobile device.
+ 1. The mobile device embeds the new public key in a public certificate that contains a citation to the public certificate for the previous key pair.
+ 1. The HSM digitally signs the new public certificate using the **previous** private key.
+ 1. The mobile device publishes the new public certificate to the cloud.
+
+This process ensures that each public certificate can be validated using the previous public certificate in the chain. It adds some complexity by requiring a third state in the state machine (Two Key Pairs), but is well worth the added security and auditablility.

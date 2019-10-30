@@ -1,69 +1,59 @@
 ![Logo](docs/images/CraterDogLogo.png)
 
-### Welcome
-You have arrived at version 2 of the _Bali Component Framework™_ project. If you are a "bottom-up"
-type learner, you have come to the right place. If not, maybe start
-[here](https://github.com/craterdog-bali/js-bali-nebula-api/wiki) instead, or iterate between
-the two. The Bali Component Framework™ provides the foundation for the _Bali Nebula™_ cloud-based
-operating system. Version 2 is the first stable version of the framework and is ready for general
-use. There are likely some bugs remaining in the framework so watch for _minor releases_ which fix
-bugs and add functionality, and for _emergency bug patches_. Minor releases (e.g. v2.x) and
-emergency bug patches (e.g. v2.x.y) should **never break** the public interface for the framework.
-![Pyramid](docs/images/BaliPyramid.png)
+### _Proprietary Technology_
+_The technology and source code in this project are for reference purposes only.  They are protected
+by US Patent 9,853,813 and any use of either without a license from Crater Dog Technologies™ will
+be deemed an infringement of the patent.  Crater Dog Technologies™ retains full ownership of this
+proprietary technology.  If you are interested in experimenting with, or licensing the technology,
+please contact us at [craterdog@gmail.com](mailto:craterdog@gmail.com)._
 
-The framework provides a rich set of JavaScript based _components_ and _utilities_
-that can be used to model structured information and processes. A component representing such
-information may then be exported as a _document_ string containing
-[_Bali Document Notation™_](Document-Notation).
+### Getting Started
+To get started with this project you should do the following:
+ 1. Purchase an [Adafruit BLE nRF52 Feather Board](https://www.adafruit.com/product/3406) from
+ Adafruit. Include in the order a rechargeable battery like the
+ [Lithium Ion Polymer 3.7v 350mAh](https://www.adafruit.com/product/2750) which plugs into the
+ board.
+ 1. Download and install, on your Mac or PC, the [Arduino IDE](https://www.arduino.cc/en/Main/Software).
+ 1. Configure the IDE by following
+ [these instructions](https://learn.adafruit.com/adafruit-arduino-ide-setup/arduino-1-dot-6-x-ide).
+ 1. Clone this project on your computer by doing the following:
+     ```
+     git clone https://github.com/derknorton/cpp-bali-hsm-prototype.git
+     ```
+ 1. Open the Arduino IDE and using the `Arduino/Preferences...` menu set the "Sketchbook location"
+ to be the `cpp-bali-hsm-prototype` directory using the `Browse` button. This will make sure it can
+ find your `libraries/` directory.
+ 1. Load the _sketch_ that is in this folder of the project using the `File/Open...` menu:
+     ```
+     ./cpp-bali-hsm-prototype/HSMProto/HSMProto.ino
+     ```
+ 1. Connect your feather board to your computer using a micro USB cable.
+ 1. Select the board type (Adafruit Bluefruit Feather nRF52832) from the `Tools/Board` menu.
+ 1. Select the serial port as something like "cu.SLAB_USBtoUART" from the `Tools/Port` menu.
+ 1. The nRF52832 processor has an outdated bootloader. Select the "Bootloader DFU for the nRF52832"
+ from the `Tools/Programmer` menu.
+ 1. Upload the new bootloader by selecting `Tools/Burn Bootloader` and then wait for it to finish.
+ 1. Then select the "Arduino as ISP" programmer from the `Tools/Programmer` menu.
+ 1. Click on the "check mark" button to compile the sketch, and then on the "right arrow" button to
+ upload it to your board.
+ 1. When the code is done uploading, click on the "magnifying glass" button in the upper right
+ corner to bring up the Serial Monitor. You should see it output something like the following:
+     ```
+     13:35:41.771 -> The ArmorD™ v1 Console
+     13:35:41.771 -> ----------------------
+     13:35:41.771 ->
+     13:35:41.771 -> Initializing the hardware security module (HSM)...
+     13:35:41.771 -> Checking for a button...
+     13:35:46.833 -> The button is disabled.
+     13:35:46.833 -> Loading the state of the HSM...
+     13:35:46.833 -> Reading the state file...
+     13:35:46.833 -> The current state is: 1
+     13:35:46.833 -> Done.
+     13:35:46.833 ->
+     13:35:46.833 -> Initializing the bluetooth module...
+     13:35:46.833 -> Done.
+     13:35:46.833 ->
+     ```
 
-### An Example Document
-To whet your appetite, here is a short example document that demonstrates the use of some of the
-more common component types available in the framework:
-```
-[
-    $transactionId: #LYZ6PJ9GBABSF18MQMBSJDV7KAPV4MS7
-    $timestamp: <2017-12-30T17:38:35.726>(
-        $city: "Madrid"
-        $country: "Spain"
-    )
-    $consumer: [
-        $accountId: #SFNYCS6WTNCAVQ43DDS9HQJQX2A1XAPZ
-        $email: <mailto:jane.smith@gmail.com>
-    ]
-    $merchant: [
-        $accountId: #GYR0D0N7D7RGLAMM50TA7YYP9TRCYFF0
-        $name: "Cool Deals R Us"
-    ]
-    $items: [
-        [
-            $name: "Hover Board"
-            $version: v2.65
-            $quantity: 1
-            $price: 142($currency: $USD)
-        ]
-        [
-            $name: "Hover Battery Packs"
-            $version: v15.3.7
-            $quantity: 2
-            $price: 16($currency: $USD)
-        ]
-    ]
-    $tax: 10.77($currency: $EUR)
-    $total: 184.77($currency: $EUR)
-]($type: /acme/accounting/Transaction/v3.4)
-```
-
-The document itself is fairly straight forward. It captures the transaction information associated
-with a payment from a consumer to a merchant. The example has been overly simplified but it gives
-you the gist of the rich component types available from the Bali Component Framework™ via their
-corresponding [_Bali Document Notation™_](Document-Notation) representation.
-
-### In Summary
-The Bali Component Framework™ is a bit like [JSON](https://www.json.org/) on steroids. It supports
-a much richer set of primitive elements and collection classes (20 types in all) compared with
-JSON's five total types. And just as JavaScript extends JSON to support functions, the Bali
-Component Framework™ provides a rich set of procedural constructs that make managing the components
-in the cloud simple and secure.
-
-To dive in deeper on the parts of the framework that interest you most, click on links listed in
-the side bar in the upper right corner [↗️](#Welcome) of this page.
+Your HSM prototype is now ready to receive connections from an HSM proxy running on a mobile device
+or laptop computer.
