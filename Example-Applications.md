@@ -34,10 +34,10 @@ a login request to be signed and the mobile key.
 away the private key.
  1. The wearable device returns the signed login request to the operating system of the mobile
 device or laptop.
- 1. The operating system downloads from the Bali Nebula™ the public certificate associated with the
-wearable device and uses it to validate the digital signature on the returned login request.
- 1. If the signature is valid and the user is authorized to have access to the device, the
- operating system unlocks the device.
+ 1. The operating system downloads, from the Bali Nebula™, the public certificate associated with
+the wearable device and uses it to validate the digital signature on the returned login request.
+ 1. If the signature is valid, and the user is authorized to have access to the device, the
+operating system unlocks the device.
 
  Notice that the user did not have to do anything to authenticate herself, it all happened
  automatically.
@@ -57,10 +57,10 @@ the access request to be signed and the mobile key.
 away the private key.
  1. The wearable device returns the signed access request to the mobile device.
  1. The mobile device sends the signed access request to the smart lock.
- 1. The smart lock downloads from the Bali Nebula™ the public certificate associated with the
+ 1. The smart lock downloads, from the Bali Nebula™, the public certificate associated with the
 user's identity and uses it to validate the digital signature on the signed access request.
- 1. If the signature is valid and the user is authorized to have access to the door, the smart lock
- unlocks the door.
+ 1. If the signature is valid, and the user is authorized to have access to the door, the smart lock
+unlocks the door.
 
  Again, the user did not have to do anything to authenticate herself, it all happened automatically.
 
@@ -77,17 +77,40 @@ the login request to be signed and the browser's mobile key.
  1. The wearable device reconstructs the private key using the mobile key and its own wearable key.
  1. The wearable device digitally signs the login request using the private key and then throws
 away the private key.
- 1. The wearable device returns the signed access request to the browser.
+ 1. The wearable device returns the signed login request to the browser.
  1. The browser sends the signed login request to the secure website.
- 1. The secure website downloads from the Bali Nebula™ the public certificate associated with the
+ 1. The secure website downloads, from the Bali Nebula™, the public certificate associated with the
 user's identity and uses it to validate the digital signature on the signed login request.
- 1. If the signature is valid and the user is authorized to have access to the website, the website
- returns a valid session cookie and the user is now logged in.
+ 1. If the signature is valid, and the user is authorized to have login to the website, the website
+returns a valid session cookie and the user is now logged in.
 
  By now you are sensing a pattern, the user did not have to do anything to authenticate herself, it
  all happened automatically.
 
 #### Pay a Merchant at a Brick and Mortar Store
+Mobile payment applications like PayPal™ and ApplePay™ are beginning to gain traction. But they
+authenticate the consumer using the same old password and MFA mechanisms that have been shown to be
+vulnerable to attack. These applications also depend on traditional payment instruments like credit
+and debit cards. What if you could generate an unforgeable financial transaction with a merchant in
+a way that allowed the merchant to validate the transaction without any risk of fraud? The Wearable
+Identity System™ allows for just such thing:
+ 1. The consumer touches their mobile device to the merchant's terminal when they are ready to pay
+for a product or service.
+ 1. The merchant's terminal sends the mobile device the bill in the form of a financial transaction.
+ 1. The consumer reviews and approves the transaction by pressing the "Pay" button on the mobile
+device.
+ 1. The mobile device then sends a digital signing request to the wearable device including the
+financial transaction to be signed and the mobile key.
+ 1. The wearable device reconstructs the private key using the mobile key and its own wearable key.
+ 1. The wearable device digitally signs the financial transaction using the private key and then
+throws away the private key.
+ 1. The wearable device returns the signed financial transaction to the mobile device.
+ 1. The mobile device sends the signed financial transaction back to the merchant's terminal.
+ 1. The merchant's terminal downloads, from the Bali Nebula™, the public certificate associated with
+the consumer's identity and uses it to validate the digital signature on the signed financial
+transaction.
+ 1. If the signature is valid, the merchant's terminal displays a "Transaction Complete" message and
+the consumer receives her product or service.
 
 #### Perform a Financial Transaction with a Bank
 
