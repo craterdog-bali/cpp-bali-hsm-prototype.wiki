@@ -7,7 +7,7 @@ be deemed an infringement of the patent.  Crater Dog Technologies™ retains ful
 proprietary technology.  If you are interested in experimenting with, or licensing the technology,
 please contact us at [craterdog@gmail.com](mailto:craterdog@gmail.com)._
 
-### Example applications
+### Example Applications
 There are many possible applications of the Crater Dog Technologies™
 [Wearable Identity System™](https://craterdog.com/Identity.html). Here are a few of the more
 interesting ones:

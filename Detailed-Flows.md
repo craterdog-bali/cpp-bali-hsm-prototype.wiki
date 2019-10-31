@@ -7,7 +7,7 @@ be deemed an infringement of the patent.  Crater Dog Technologies™ retains ful
 proprietary technology.  If you are interested in experimenting with, or licensing the technology,
 please contact us at [craterdog@gmail.com](mailto:craterdog@gmail.com)._
 
-### Example Flows
+### Detailed Flows
 The [ArmorD™ protocol](ArmorD-Protocol) was designed to appear to run synchronously even though the
 underlying bluetooth protocol that it uses to receive requests is an asynchronous protocol.  To
 achieve this ArmorD™ maintains a [global state](State-Machine).  If the mobile device
