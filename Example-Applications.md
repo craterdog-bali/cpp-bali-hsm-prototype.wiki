@@ -16,7 +16,7 @@ interesting ones:
  * [Log a Browser into a Website](#Log-a-Browser-into-a-Website)
  * [Execute a Financial Transaction with a Bank](#Execute-a-Financial-Transaction-with-a-Bank)
  * [Pay a Merchant at a Brick and Mortar Store](#Pay-a-Merchant-at-a-Brick-and-Mortar-Store)
- * [Notary a Legal Document](#Notarize-a-Legal-Document)
+ * [Notarize a Legal Document](#Notarize-a-Legal-Document)
 
 #### Automatically Unlock a Mobile Device or Laptop Computer
 Most people today rely on passwords, PINs, and/or
@@ -137,4 +137,26 @@ transaction.
  1. If the signature is valid, the merchant's terminal displays a "Transaction Complete" message and
 the consumer receives her product or service.
 
-#### Notary a Legal Document
+#### Notarize a Legal Document
+We occasionally need to have legal documents notarized before a Public Notary. This is time
+consuming and won't actually guarantee that the notarized document can't be changed in some subtle
+way **after** it was notarized.  The Wearable Identity System™ is the perfect digital replacement
+for this outdated practice:
+ 1. An attorney sends a client an electronic version of a legal document to be notarized.
+ 1. After reviewing the document on her mobile device, the client presses the "Notarize" button to
+initiate the notarization process.
+ 1. The mobile device then sends a digital signing request to the wearable device including the
+legal document to be signed and the mobile key.
+ 1. The wearable device reconstructs the private key using the mobile key and its own wearable key.
+ 1. The wearable device digitally signs the legal document using the private key and then throws
+away the private key.
+ 1. The wearable device returns the signed legal document to the mobile device.
+ 1. The mobile device sends the signed legal document back to the attorney.
+ 1. The attorney downloads, from the Bali Nebula™, the public certificate associated with
+the client and uses it to validate the digital signature on the signed legal document.
+ 1. If the signature is valid, the attorney (and anyone else at a later date) considers the
+legal document to have been properly notarized by the client.
+
+Unlike a traditional notarized document, if anything changes in either the legal document or the
+digital signature, the signature will no longer match the document.  It truly represents a frozen
+version of the legal document with proof that only the client could have approved it.
