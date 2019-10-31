@@ -7,11 +7,11 @@ be deemed an infringement of the patent.  Crater Dog Technologies™ retains ful
 proprietary technology.  If you are interested in experimenting with, or licensing the technology,
 please contact us at [craterdog@gmail.com](mailto:craterdog@gmail.com)._
 
-### Use Cases
+### Example applications
 There are many possible applications of the Crater Dog Technologies™
 [Wearable Identity System™](https://craterdog.com/Identity.html). Here are a few of the more
 interesting ones:
- * [Automatically Unlock a Mobile Device or Laptop Computer](#Automatically-Unlock-a-Mobile-Device-or-Laptop Computer)
+ * [Automatically Unlock a Mobile Device or Laptop Computer](#Automatically-Unlock-a-Mobile-Device-or-Laptop-Computer)
  * [Automatically Unlock a Door](#Automatically-Unlock-a-Door)
  * [Log a Browser into a Website](#Log-a-Browser-into-a-Website)
  * [Pay a Merchant at a Brick and Mortar Store](#Pay-a-Merchant-at-a-Brick-and-Mortar-Store)

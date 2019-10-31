@@ -2,5 +2,5 @@
  * [Getting Started](Getting-Started)
  * [State Machine](State-Machine)
  * [ArmorD™ Protocol](ArmorD-Protocol)
- * [Example Flows](Example-Flows)
- * [Use Cases](Use-Cases)
+ * [Detailed Flows](Detailed-Flows)
+ * [Example Applications](Example-Applications)
