@@ -14,8 +14,8 @@ interesting ones:
  * [Automatically Unlock a Mobile Device or Laptop Computer](#Automatically-Unlock-a-Mobile-Device-or-Laptop-Computer)
  * [Automatically Unlock a Door](#Automatically-Unlock-a-Door)
  * [Log a Browser into a Website](#Log-a-Browser-into-a-Website)
+ * [Execute a Financial Transaction with a Bank](#Execute-a-Financial-Transaction-with-a-Bank)
  * [Pay a Merchant at a Brick and Mortar Store](#Pay-a-Merchant-at-a-Brick-and-Mortar-Store)
- * [Perform a Financial Transaction with a Bank](#Perform-a-Financial-Transaction-with-a-Bank)
  * [Notary a Legal Document](#Notarize-a-Legal-Document)
 
 #### Automatically Unlock a Mobile Device or Laptop Computer
@@ -87,6 +87,31 @@ returns a valid session cookie and the user is now logged in.
  By now you are sensing a pattern, the user did not have to do anything to authenticate herself, it
  all happened automatically.
 
+#### Execute a Financial Transaction with a Bank
+Most banks now support on-line banking via their website and many also provide a mobile application
+to do the same.  In either case, a user must authenticate herself prior to doing the on-line
+banking.  One problem with this is if the user forgets to logout afterwards, someone else can access
+their bank accounts.  A better solution is to require that each on-line transaction contain
+information that allows the bank to authenticate the user prior to performing the transaction.  The
+Wearable Identity System™ makes this possible:
+ 1. The user opens the banking application on their mobile device.
+ 1. The application displays the different transaction types that are possible.
+ 1. The user decides to transfer money from one account to another account.
+ 1. The mobile device then sends a digital signing request to the wearable device including the
+bank transaction to be signed and the mobile key.
+ 1. The wearable device reconstructs the private key using the mobile key and its own wearable key.
+ 1. The wearable device digitally signs the bank transaction using the private key and then throws
+away the private key.
+ 1. The wearable device returns the signed bank transaction to the mobile device.
+ 1. The application running on the mobile device sends the signed bank transaction to the bank.
+ 1. The bank downloads, from the Bali Nebula™, the public certificate associated with the user's
+account and uses it to validate the digital signature on the signed bank transaction.
+ 1. If the signature is valid, the bank performs the account transfer.
+
+Notice that with this approach, the user never needs to login to the banking application.  Each
+interaction between the application and the bank has its own digitally signed authentication built
+in.
+
 #### Pay a Merchant at a Brick and Mortar Store
 Mobile payment applications like PayPal™ and ApplePay™ are beginning to gain traction.  But they
 authenticate the consumer using the same old password and MFA mechanisms that have been shown to be
@@ -111,7 +136,5 @@ the consumer's identity and uses it to validate the digital signature on the sig
 transaction.
  1. If the signature is valid, the merchant's terminal displays a "Transaction Complete" message and
 the consumer receives her product or service.
-
-#### Perform a Financial Transaction with a Bank
 
 #### Notary a Legal Document
