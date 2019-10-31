@@ -1,6 +1,6 @@
  * [Project Overview](Home)
  * [Getting Started](Getting-Started)
  * [State Machine](State-Machine)
- * [ArmorD™ Protocol](ArmorD-Protocol)
+ * [ArmorD™ Protocol](ArmorD™-Protocol)
  * [Detailed Flows](Detailed-Flows)
  * [Example Applications](Example-Applications)
