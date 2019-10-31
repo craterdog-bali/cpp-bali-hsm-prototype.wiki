@@ -3,3 +3,4 @@
  * [State Machine](State-Machine)
  * [ArmorD™ Protocol](ArmorD-Protocol)
  * [Example Flows](Example-Flows)
+ * [Use Cases](Use-Cases)

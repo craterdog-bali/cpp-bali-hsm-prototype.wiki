@@ -43,6 +43,26 @@ wearable device and uses it to validate the digital signature on the returned lo
  automatically.
 
 #### Automatically Unlock a Door
+Traditional keys are quickly becoming a thing of the past. Smart locks with electronic cards or fobs
+are replacing them. But if someone steals your electronic card or fob, they can use it as if they
+were you. The Wearable Identity System™ eliminates this problem by requiring both your mobile device
+and a wearable device containing ArmorD™. The use case for this type of scenario is as follows:
+ 1. The user walks up to the door to their home, car or office.
+ 1. Their mobile device senses the smart lock on the door and generates an access request containing
+the user's identity.
+ 1. The mobile device then sends a digital signing request to the wearable device including
+the access request to be signed and the mobile key.
+ 1. The wearable device reconstructs the private key using the mobile key and its own wearable key.
+ 1. The wearable device digitally signs the access request using the private key and then throws
+away the private key.
+ 1. The wearable device returns the signed access request to the mobile device.
+ 1. The mobile device sends the signed access request to the smart lock.
+ 1. The smart lock downloads from the Bali Nebula™ the public certificate associated with the
+user's identity and uses it to validate the digital signature on the signed access request.
+ 1. If the signature is valid and the user is authorized to have access to the door, the smart lock
+ unlocks the door.
+
+ Again, the user did not have to do anything to authenticate herself, it all happened automatically.
 
 #### Log a Browser into a Website
 
