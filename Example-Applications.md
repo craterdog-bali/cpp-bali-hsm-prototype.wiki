@@ -9,7 +9,7 @@ please contact us at [craterdog@gmail.com](mailto:craterdog@gmail.com)._
 
 ### Example Applications
 There are many possible applications of the Crater Dog Technologies™
-[Wearable Identity System™](https://craterdog.com/Identity.html). Here are a few of the more
+[Wearable Identity System™](https://craterdog.com/Identity.html).  Here are a few of the more
 interesting ones:
  * [Automatically Unlock a Mobile Device or Laptop Computer](#Automatically-Unlock-a-Mobile-Device-or-Laptop-Computer)
  * [Automatically Unlock a Door](#Automatically-Unlock-a-Door)
@@ -21,11 +21,11 @@ interesting ones:
 #### Automatically Unlock a Mobile Device or Laptop Computer
 Most people today rely on passwords, PINs, and/or
 [multi-factor authentication](https://en.wikipedia.org/wiki/Multi-factor_authentication)
-(aka MFA) techniques to unlock their various devices. This approach is both time consuming and
-error prone. The passwords and PINs are easily stolen and even biometric MFA techniques like
-fingerprint recognition may be [spoofed](https://srlabs.de/bites/spoofing-fingerprints/). Using
+(aka MFA) techniques to unlock their various devices.  This approach is both time consuming and
+error prone.  The passwords and PINs are easily stolen and even biometric MFA techniques like
+fingerprint recognition may be [spoofed](https://srlabs.de/bites/spoofing-fingerprints/).  Using
 ArmorD™ in the wearable part of the Crater Dog Technologies™ Wearable Identity System™ makes
-existing authentication mechanisms obsolete. This can be accomplished as follows:
+existing authentication mechanisms obsolete:
  1. The user wakes up their mobile device or laptop computer by pressing a button or opening it.
  1. The device's operating system sends a digital signing request to the wearable device including
 a login request to be signed and the mobile key.
@@ -43,10 +43,10 @@ operating system unlocks the device.
  automatically.
 
 #### Automatically Unlock a Door
-Traditional keys are quickly becoming a thing of the past. Smart locks with electronic cards or fobs
-are replacing them. But if someone steals your electronic card or fob, they can use it as if they
-were you. The Wearable Identity System™ eliminates this problem by requiring both your mobile device
-and a wearable device containing ArmorD™. The use case for this type of scenario is as follows:
+Traditional keys are quickly becoming a thing of the past.  Smart locks with electronic cards or
+fobs are replacing them.  But if someone steals your electronic card or fob, they can use it as if
+they were you.  The Wearable Identity System™ eliminates this problem by requiring both your mobile
+device and a wearable device containing ArmorD™:
  1. The user walks up to the door to their home, car or office.
  1. Their mobile device senses the smart lock on the door and generates an access request containing
 the user's identity.
@@ -66,10 +66,10 @@ unlocks the door.
 
 #### Log a Browser into a Website
 Passwords and [multi-factor authentication](https://en.wikipedia.org/wiki/Multi-factor_authentication)
-(aka MFA) are still used extensively to log a user into a website from their browser. But passwords
-and MFA devices are tedious to use and easily stolen. Once again, the Wearable Identity System™
+(aka MFA) are still used extensively to log a user into a website from their browser.  But passwords
+and MFA devices are tedious to use and easily stolen.  Once again, the Wearable Identity System™
 comes to the rescue by allowing automatic login of a browser to secure websites that are integrated
-with the Bali Nebula™. An example use case for this scenario is as follows:
+with the Bali Nebula™:
  1. The user points their browser at a secure website.
  1. Their browser generates a login request containing the user's identity.
  1. The browser then sends a digital signing request to the wearable device including
@@ -88,10 +88,10 @@ returns a valid session cookie and the user is now logged in.
  all happened automatically.
 
 #### Pay a Merchant at a Brick and Mortar Store
-Mobile payment applications like PayPal™ and ApplePay™ are beginning to gain traction. But they
+Mobile payment applications like PayPal™ and ApplePay™ are beginning to gain traction.  But they
 authenticate the consumer using the same old password and MFA mechanisms that have been shown to be
-vulnerable to attack. These applications also depend on traditional payment instruments like credit
-and debit cards. What if you could generate an unforgeable financial transaction with a merchant in
+vulnerable to attack.  These applications also depend on traditional payment instruments like credit
+and debit cards.  What if you could generate an unforgeable financial transaction with a merchant in
 a way that allowed the merchant to validate the transaction without any risk of fraud? The Wearable
 Identity System™ allows for just such thing:
  1. The consumer touches their mobile device to the merchant's terminal when they are ready to pay

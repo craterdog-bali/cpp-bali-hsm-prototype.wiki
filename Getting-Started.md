@@ -10,7 +10,7 @@ please contact us at [craterdog@gmail.com](mailto:craterdog@gmail.com)._
 ### Getting Started
 To get started with this project you should do the following:
  1. Purchase an [Adafruit BLE nRF52 Feather Board](https://www.adafruit.com/product/3406) from
- Adafruit. Include in the order a rechargeable battery like the
+ Adafruit.  Include in the order a rechargeable battery like the
  [Lithium Ion Polymer 3.7v 350mAh](https://www.adafruit.com/product/2750) which plugs into the
  board.
  1. Download and install, on your Mac or PC, the [Arduino IDE](https://www.arduino.cc/en/Main/Software).
@@ -21,7 +21,7 @@ To get started with this project you should do the following:
      git clone https://github.com/derknorton/cpp-bali-hsm-prototype.git
      ```
  1. Open the Arduino IDE and using the `Arduino/Preferences...` menu set the "Sketchbook location"
- to be the `cpp-bali-hsm-prototype` directory using the `Browse` button. This will make sure it can
+ to be the `cpp-bali-hsm-prototype` directory using the `Browse` button.  This will make sure it can
  find your `libraries/` directory.
  1. Load the _sketch_ that is in this folder of the project using the `File/Open...` menu:
      ```
@@ -30,14 +30,14 @@ To get started with this project you should do the following:
  1. Connect your feather board to your computer using a micro USB cable.
  1. Select the board type (Adafruit Bluefruit Feather nRF52832) from the `Tools/Board` menu.
  1. Select the serial port as something like "cu.SLAB_USBtoUART" from the `Tools/Port` menu.
- 1. The nRF52832 processor has an outdated bootloader. Select the "Bootloader DFU for the nRF52832"
+ 1. The nRF52832 processor has an outdated bootloader.  Select the "Bootloader DFU for the nRF52832"
  from the `Tools/Programmer` menu.
  1. Upload the new bootloader by selecting `Tools/Burn Bootloader` and then wait for it to finish.
  1. Then select the "Arduino as ISP" programmer from the `Tools/Programmer` menu.
  1. Click on the "check mark" button to compile the sketch, and then on the "right arrow" button to
  upload it to your board.
  1. When the code is done uploading, click on the "magnifying glass" button in the upper right
- corner to bring up the Serial Monitor. You should see it output something like the following:
+ corner to bring up the Serial Monitor.  You should see it output something like the following:
      ```
      13:35:41.771 -> The ArmorD™ v1 Console
      13:35:41.771 -> ----------------------

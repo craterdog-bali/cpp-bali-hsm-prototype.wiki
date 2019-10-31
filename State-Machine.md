@@ -31,10 +31,10 @@ signature.
 key.
 
 #### Key Rotation
-Special attention should be paid to the concept of rotating the key pairs. Each key pair is good
+Special attention should be paid to the concept of rotating the key pairs.  Each key pair is good
 for signing about 100 byte arrays before it has "leaked" enough information to make calculating
-the private key a remote possibility. So in general, it is best to rotate the keys about every
-100 signing requests. The process of rotating the keys takes several steps:
+the private key a remote possibility.  So in general, it is best to rotate the keys about every
+100 signing requests.  The process of rotating the keys takes several steps:
  1. Save the existing key pair.
  1. Generate a new key pair and return the new public key to the mobile device.
  1. The mobile device embeds the new public key in a public certificate that contains a citation
@@ -44,7 +44,7 @@ to the public certificate for the previous key pair.
  1. ArmorD™ forgets the previous private key.
 
 This process ensures that each public certificate can be validated using the previous public
-certificate in the chain. It adds some complexity by requiring a third state in the state
+certificate in the chain.  It adds some complexity by requiring a third state in the state
 machine (Two Key Pairs), but is well worth the added security and auditablility.  The follow
 sequence diagram shows this process.
 ![Sequence Diagram](docs/images/RotateKeys.png)
