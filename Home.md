@@ -14,7 +14,7 @@ project.  It is a working prototype of the **wearable** part of the Crater Dog T
 [Wearable Identity System™](https://craterdog.com/Identity.html).  This project provides C++ code
 that can be uploaded to an [Adafruit BLE nRF52 feather board](https://www.adafruit.com/product/3406)
 to create the **prototype** hardware security module (code named "ArmorD™"). A hardened production
-version of ArmorD could then be embedded in a wearable device like a ring, pendant or fob.
+version of ArmorD™ could then be embedded in a wearable device like a ring, pendant or fob.
 
 ### Overview
 [Public-private key cryptography](https://en.wikipedia.org/wiki/Public-key_cryptography) is used by
@@ -22,21 +22,23 @@ computer systems everywhere to ensure that they are "who" they claim to be and t
 communications with those systems confidential. But the security of this approach depends on
 preventing the private key from being stolen. For systems that are running in a physically secure
 environment like the cloud, this is no problem. But what about mobile devices which may be lost or
-stolen and the private key with them?
+stolen and with them their private keys?
 
 The prototype HSM that is implemented by this project provides a
 [patented](https://patents.google.com/patent/US9853813) mechanism to protect a private key in a way
 that permits a mobile device to digitally sign any reasonably sized byte stream (<10K bytes). This
-allows the user of applications running on the mobile device to safely perform a multitude of
+allows the user of an application running on the mobile device to safely perform a multitude of
 security related tasks including:
- * _Automatically unlocking their mobile device or laptop_
+ * _Automatically unlocking their mobile device or laptop computer_
  * _Logging the user into a website without the use of a password or two factor authentication_
  * _Authorizing a business transaction with a merchant either at a brick and mortar store or online_
- * _Signing a legal contract in a way that cannot be forged or tampered with_
+ * _Signing a legal document in a way that cannot be forged or tampered with_
 
 What makes this approach special is the fact that neither the HSM nor the mobile device maintains
 the private key, so if either one of them is lost or stolen, the private key cannot be compromised.
-In fact, **the private key is never actually stored anywhere**.
+In fact, **the private key is never actually stored anywhere**. And yet, the **public** key is
+available to anyone and can be used to validate the digital signature that was created using the
+private key.
 
 ### Cryptographic Operations
 The HSM provides the following simple low level cryptographic operations that can be used to
