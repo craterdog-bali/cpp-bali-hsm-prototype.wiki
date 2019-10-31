@@ -3,4 +3,3 @@
  * [State Machine](State-Machine)
  * [Binary Protocol](Binary-Protocol)
  * [Example Flows](Example-Flows)
- * [Hacking Challenge](Hacking-Challenge)
