@@ -55,5 +55,5 @@ To get started with this project you should do the following:
      13:35:46.833 ->
      ```
 
-Your HSM prototype is now ready to receive connections from an HSM proxy running on a mobile device
+Your ArmorD™ is now ready to receive connections from an HSM proxy running on a mobile device
 or laptop computer.

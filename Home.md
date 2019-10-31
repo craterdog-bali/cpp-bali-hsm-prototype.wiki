@@ -24,40 +24,40 @@ preventing the private key from being stolen. For systems that are running in a 
 environment like the cloud, this is no problem. But what about mobile devices which may be lost or
 stolen and with them their private keys?
 
-The prototype HSM that is implemented by this project provides a
-[patented](https://patents.google.com/patent/US9853813) mechanism to protect a private key in a way
-that permits a mobile device to digitally sign any reasonably sized byte stream (<10K bytes). This
-allows the user of an application running on the mobile device to safely perform a multitude of
-security related tasks including:
+ArmorD™ provides a [patented](https://patents.google.com/patent/US9853813) mechanism to protect a
+private key in a way that permits a mobile device to digitally sign any reasonably sized byte
+stream (<10K bytes). This allows the user of an application running on the mobile device to safely
+perform a multitude of security related tasks including:
  * _Automatically unlocking their mobile device or laptop computer_
  * _Logging the user into a website without the use of a password or two factor authentication_
  * _Authorizing a business transaction with a merchant either at a brick and mortar store or online_
  * _Signing a legal document in a way that cannot be forged or tampered with_
 
-What makes this approach special is the fact that neither the HSM nor the mobile device maintains
-the private key, so if either one of them is lost or stolen, the private key cannot be compromised.
-In fact, **the private key is never actually stored anywhere**. And yet, the **public** key is
-available to anyone and can be used to validate the digital signature that was created using the
-private key.
+What makes this approach special is the fact that neither the ArmorD™ nor the mobile device
+maintains the private key, so if either one of them is lost or stolen, the private key cannot be
+compromised. In fact, **the private key is never actually stored anywhere**. And yet, the **public**
+key is available to anyone and can be used to validate the digital signature that was created using
+the private key.
 
 ### Cryptographic Operations
-The HSM provides the following simple low level cryptographic operations that can be used to
+ArmorD™ provides the following simple low level cryptographic operations that can be used to
 construct a multitude of higher level security applications:
  * **generateKeys** - generates a new public-private key pair and returns the public key
- * **rotateKeys** - replaces the existing public-private key pair with a new one and returns the new
-public key
+ * **rotateKeys** - replaces the existing public-private key pair with a new one and returns the
+new public key
  * **eraseKeys** - erases any existing key pair
  * **digestBytes** - returns a SHA512 digital digest for a specified array of bytes
  * **signBytes** - uses the private key to generate a digital signature for a specified array of
 bytes and returns the signature
  * **validSignature?** - checks to see whether or not a specified array of bytes and a digital
- signature of those bytes was generated using the private key associated with a specified public key
+signature of those bytes was generated using the private key associated with a specified public
+key
 
 ### In Summary
-A user carrying with them the HSM as a wearable device can use applications running on her mobile
+A user carrying ArmorD™ with them as a wearable device can use applications running on their mobile
 device to perform many security related tasks without worrying about whether or not the private key
 that is being used by the applications to digitally sign things is safe.  The private key does not
-reside anywhere and therefore cannot be stolen.
+reside anywhere and therefore cannot be stolen or compromised.
 
 To dive in deeper on the parts of the prototype that interest you most, click on links listed in
 the side bar in the upper right corner [↗️](Home) of this page.

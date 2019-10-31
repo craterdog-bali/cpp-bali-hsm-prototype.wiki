@@ -11,23 +11,23 @@ please contact us at [craterdog@gmail.com](mailto:craterdog@gmail.com)._
 There are many possible applications of the Crater Dog Technologies™
 [Wearable Identity System™](https://craterdog.com/Identity.html). Here are a few of the more
 interesting ones:
- * [Automatically Unlock a Mobile Device or Laptop](#Automatically-Unlock-a-Mobile-Device-or-Laptop)
+ * [Automatically Unlock a Mobile Device or Laptop Computer](#Automatically-Unlock-a-Mobile-Device-or-Laptop Computer)
  * [Automatically Unlock a Door](#Automatically-Unlock-a-Door)
  * [Log a Browser into a Website](#Log-a-Browser-into-a-Website)
  * [Pay a Merchant at a Brick and Mortar Store](#Pay-a-Merchant-at-a-Brick-and-Mortar-Store)
  * [Perform a Financial Transaction with a Bank](#Perform-a-Financial-Transaction-with-a-Bank)
  * [Notary a Legal Document](#Notarize-a-Legal-Document)
 
-#### Automatically Unlock a Mobile Device or Laptop
-Most users today rely on passwords, PINs, and/or
+#### Automatically Unlock a Mobile Device or Laptop Computer
+Most people today rely on passwords, PINs, and/or
 [multi-factor authentication](https://en.wikipedia.org/wiki/Multi-factor_authentication)
 (aka MFA) techniques to unlock their various devices. This approach is both time consuming and
 error prone. The passwords and PINs are easily stolen and even biometric MFA techniques like
 fingerprint recognition may be [spoofed](https://srlabs.de/bites/spoofing-fingerprints/). Using
-the HSM prototype as part of the Crater Dog Technologies™ Wearable Identity System™ makes existing
-authentication mechanisms obsolete. This can be accomplished as follows:
- 1. The user wakes up their mobile device or laptop computer by pressing a button or opening the lid.
- 1. The device's operating system sends a digital signing request to the wearable HSM device including
+ArmorD™ in the wearable part of the Crater Dog Technologies™ Wearable Identity System™ makes
+existing authentication mechanisms obsolete. This can be accomplished as follows:
+ 1. The user wakes up their mobile device or laptop computer by pressing a button or opening it.
+ 1. The device's operating system sends a digital signing request to the wearable device including
 a login request to be signed and the mobile key.
  1. The wearable device reconstructs the private key using the mobile key and its own wearable key.
  1. The wearable device digitally signs the login request using the private key and then throws
