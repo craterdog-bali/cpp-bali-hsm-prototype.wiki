@@ -1,5 +1,5 @@
  * [Project Overview](Home)
  * [Getting Started](Getting-Started)
  * [State Machine](State-Machine)
- * [Binary Protocol](Binary-Protocol)
+ * [ArmorD™ Protocol](ArmorD-Protocol)
  * [Example Flows](Example-Flows)
