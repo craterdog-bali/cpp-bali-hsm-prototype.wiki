@@ -65,6 +65,27 @@ user's identity and uses it to validate the digital signature on the signed acce
  Again, the user did not have to do anything to authenticate herself, it all happened automatically.
 
 #### Log a Browser into a Website
+Passwords and [multi-factor authentication](https://en.wikipedia.org/wiki/Multi-factor_authentication)
+(aka MFA) are still used extensively to log a user into a website from their browser. But passwords
+and MFA devices are tedious to use and easily stolen. Once again, the Wearable Identity System™
+comes to the rescue by allowing automatic login of a browser to secure websites that are integrated
+with the Bali Nebula™. An example use case for this scenario is as follows:
+ 1. The user points their browser at a secure website.
+ 1. Their browser generates a login request containing the user's identity.
+ 1. The browser then sends a digital signing request to the wearable device including
+the login request to be signed and the browser's mobile key.
+ 1. The wearable device reconstructs the private key using the mobile key and its own wearable key.
+ 1. The wearable device digitally signs the login request using the private key and then throws
+away the private key.
+ 1. The wearable device returns the signed access request to the browser.
+ 1. The browser sends the signed login request to the secure website.
+ 1. The secure website downloads from the Bali Nebula™ the public certificate associated with the
+user's identity and uses it to validate the digital signature on the signed login request.
+ 1. If the signature is valid and the user is authorized to have access to the website, the website
+ returns a valid session cookie and the user is now logged in.
+
+ By now you are sensing a pattern, the user did not have to do anything to authenticate herself, it
+ all happened automatically.
 
 #### Pay a Merchant at a Brick and Mortar Store
 
