@@ -27,7 +27,7 @@ The byte fields are as follows:
  * **arg N**: the Nth argument (sN bytes)
 
 #### Additional Blocks
-A request can consist of a maximum of 20,000 bytes. The first two bytes make up the _header_ which
+A request can consist of a maximum of 10,000 bytes. The first two bytes make up the _header_ which
 defines the type of request and how many arguments are included with it. The rest of the bytes
 define the _arguments_ that are passed with the request.
 
