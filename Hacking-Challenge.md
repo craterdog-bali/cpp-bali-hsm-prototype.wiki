@@ -20,27 +20,27 @@ a prototype instead of a hardened
 
 ### Rules
 The following rules must be strictly followed in order to qualify for the bounty:
- 1. Notify us in advance at [craterdog@gmail.com](sendto:craterdog@gmail.com) that you plan to
+1. Notify us in advance at [craterdog@gmail.com](sendto:craterdog@gmail.com) that you plan to
 attempt the hack.  Please provide the following information with this notification:
-     * first and last name (the name you want the check made out to)
-     * company or school affiliation (if any)
-     * physical address (to mail the check to)
-     * preferred method for contacting you (email address or phone number)
- 1. Obtain an [Adafruit BLE nRF52 feather board](https://www.adafruit.com/product/3406) either by
+ * first and last name (the name you want the check made out to)
+ * company or school affiliation (if any)
+ * physical address (to mail the check to)
+ * preferred method for contacting you (email address or phone number)
+1. Obtain an [Adafruit BLE nRF52 feather board](https://www.adafruit.com/product/3406) either by
 ordering one yourself or, if you are in the Denver/Boulder (Colorado) area, we can provide you with
 a loaner which must be returned after the attempt.  _The bounty is only valid if the hack occurs
 against this particular device._
- 1. If you obtained your own device, you must install the latest version of the C++ code from this
+1. If you obtained your own device, you must install the latest version of the C++ code from this
 project using the [Arduino IDE](https://www.arduino.cc/en/main/software).  _You may not make any
 modifications to the code before installing it._
- 1. Once you have successfully discovered the private key, notified us of the discovery, and we have
+1. Once you have successfully discovered the private key, notified us of the discovery, and we have
 verified that it matches its corresponding public key, you must demonstrate for us in a repeatable
 manner how you were able to obtain it.
- 1. Since the ArmorD™ device is only a prototype and not a hardened HSM, the following attack
+1. Since the ArmorD™ device is only a prototype and not a hardened HSM, the following attack
 vectors forbidden:
-     * monitoring the voltages of any pins or traces on the device
-     * heating or cooling the device prior to or during testing
- 1. Note: EMF monitoring **is allowed** even though a hardened device would shield its internal
+ * monitoring the voltages of any pins or traces on the device
+ * heating or cooling the device prior to or during testing
+1. Note: EMF monitoring **is allowed** even though a hardened device would shield its internal
 radiation from the outside.  We are curious if the software cryptography libraries we use are
 vulnerable to that type of attack.
 
