@@ -60,5 +60,12 @@ repositories:
  * [US Patent 9,853,813](https://patents.google.com/patent/US9853813)
 
 #### Test Clients
+There are a few test clients that can be used to make requests on the ArmorD™ device, or you can
+write your own.
+ * [a NodeJS based unit test](https://github.com/craterdog-bali/js-bali-hsm-proxy/blob/master/cli.js)
+ * [a NodeJS based CLI](https://github.com/craterdog-bali/js-bali-hsm-proxy/blob/master/cli.js)
+ * [a Swift based iPhone App](https://github.com/adalloul0928/Project-Zen)
 
 #### Additional Questions
+We want to help make you successful in your hacking attempt.  For any additional questions or
+comments, don't hesitate to contact us at [craterdog@gmail.com](sendto:craterdog@gmail.com).
