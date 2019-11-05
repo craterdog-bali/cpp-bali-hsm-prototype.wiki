@@ -37,7 +37,7 @@ modifications to the code before installing it._
 verified that it matches its corresponding public key, you must demonstrate for us in a repeatable
 manner how you were able to obtain it.
 1. Since the ArmorD™ device is only a prototype and not a hardened HSM, the following attack
-vectors forbidden:
+vectors not allowed:
    * monitoring the voltages of any pins or traces on the device
    * heating or cooling the device prior to or during testing
 1. Note: EMF monitoring **is allowed** even though a hardened device would shield its internal
