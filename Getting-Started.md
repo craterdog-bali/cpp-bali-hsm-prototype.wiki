@@ -14,16 +14,27 @@ To get started with this project you should do the following:
  [Lithium Ion Polymer 3.7v 350mAh](https://www.adafruit.com/product/2750) which plugs into the
  board.
  1. Download and install, on your Mac or PC, the [Arduino IDE](https://www.arduino.cc/en/Main/Software).
- 1. Configure the IDE by following
- [these instructions](https://learn.adafruit.com/adafruit-arduino-ide-setup/arduino-1-dot-6-x-ide).
  1. Clone this project on your computer by doing the following:
      ```
      git clone https://github.com/derknorton/cpp-bali-hsm-prototype.git
      ```
- 1. Open the Arduino IDE and using the `Arduino/Preferences...` menu set the "Sketchbook location"
- to be the `cpp-bali-hsm-prototype` directory using the `Browse` button.  This will make sure it can
- find your `libraries/` directory.
- 1. Load the _sketch_ that is in this folder of the project using the `File/Open...` menu:
+ 1. Startup the Arduino IDE and open the application preferences using the `Arduino/Preferences...`
+ menu.
+ 1. Set the "Sketchbook location:" to your new `cpp-bali-hsm-prototype` directory using the `Browse`
+ button. This will make sure it can find your `libraries/` directory.
+ 1. Add the following URL to the "Additional Boards Manager URLs:"
+     ```
+     https://adafruit.github.io/arduino-board-index/package_adafruit_index.json
+     ```
+ 1. Add support for the Adafruit nRF52 boards using the `Tools/Board: "..."/Boards Manager...` menu.
+ 1. Change the "Type" from "All" to "Contributed". Then in the "Adafruit nRF52 by Adafruit" panel
+ click on the `Install` button.  The installations takes a few minutes so don't panic.
+ 1. Once the installation is done, restart the Arduino IDE to have access to the new board types.
+ 1. Now set the current board type using the `Tools/Board: "..."/Adafruit Bluefruit Feather nRF52832`
+ menu.
+ 1. Close the default _sketch_ that is currently open in the IDE.
+ 1. Open the sketch for the prototype that is in this folder of the project using the `File/Open...`
+ menu:
      ```
      ./cpp-bali-hsm-prototype/HSMProto/HSMProto.ino
      ```
@@ -33,11 +44,11 @@ To get started with this project you should do the following:
  1. The nRF52832 processor has an outdated bootloader.  Select the "Bootloader DFU for the nRF52832"
  from the `Tools/Programmer` menu.
  1. Upload the new bootloader by selecting `Tools/Burn Bootloader` and then wait for it to finish.
- 1. Then select the "Arduino as ISP" programmer from the `Tools/Programmer` menu.
  1. Click on the "check mark" button to compile the sketch, and then on the "right arrow" button to
  upload it to your board.
  1. When the code is done uploading, click on the "magnifying glass" button in the upper right
- corner to bring up the Serial Monitor.  You should see it output something like the following:
+ corner to bring up the Serial Monitor.  You may need to set the "baud rate" to "115200" so that
+ the output looks right.  You should see it output something like the following:
      ```
      13:35:41.771 -> The ArmorD™ v1 Console
      13:35:41.771 -> ----------------------
