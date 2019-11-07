@@ -11,10 +11,9 @@ please contact us at [craterdog@gmail.com](mailto:craterdog@gmail.com)._
 We at Crater Dog Technologies™ want to show that the
 [Wearable Identity System™](https://craterdog.com/Identity.html) approach is secure, robust and
 un-hackable.  So we have setup a **$1,000.00** [bounty](https://en.wikipedia.org/wiki/Bug_bounty_program)
-associated with this project (sorry, we are an unfunded startup or we would offer more!).  Your
-challenge is to be the first to extract the private key from a **prototype** ArmorD™ device and
-deliver it to us at [craterdog@gmail.com](sendto:craterdog@gmail.com).  Since the ArmorD™ device is
-a prototype instead of a hardened
+associated with this project.  Your challenge is to be the first to extract the private key from a
+**prototype** ArmorD™ device and deliver it to us at [craterdog@gmail.com](sendto:craterdog@gmail.com).
+Since the ArmorD™ device is a prototype instead of a hardened
 [hardware security module](https://en.wikipedia.org/wiki/Hardware_security_module)
 (HSM) there are specific rules you must follow while attempting this hack.
 
@@ -37,7 +36,7 @@ modifications to the code before installing it._
 verified that it matches its corresponding public key, you must demonstrate for us in a repeatable
 manner how you were able to obtain it.
 1. Since the ArmorD™ device is only a prototype and not a hardened HSM, the following attack
-vectors forbidden:
+vectors not allowed:
    * monitoring the voltages of any pins or traces on the device
    * heating or cooling the device prior to or during testing
 1. Note: EMF monitoring **is allowed** even though a hardened device would shield its internal
