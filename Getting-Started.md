@@ -29,7 +29,7 @@ To get started with this project you should do the following:
  1. Add support for the Adafruit nRF52 boards using the `Tools/Board: "..."/Boards Manager...` menu.
  1. Change the "Type" from "All" to "Contributed". Then in the "Adafruit nRF52 by Adafruit" panel
  click on the `Install` button.  The installations takes a few minutes so don't panic.
- 1. Once the installation is done, restart the Arduino IDE to have access to the new board types.
+ 1. Once the installation is done, **restart** the Arduino IDE to have access to the new board types.
  1. Close the default _sketch_ that is currently open in the IDE.
  1. Open the sketch for the prototype that is in this folder of the project using the `File/Open...`
  menu:
