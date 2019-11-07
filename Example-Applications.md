@@ -34,7 +34,7 @@ a login request to be signed and the mobile key.
 away the private key.
  1. The wearable device returns the signed login request to the operating system of the mobile
 device or laptop.
- 1. The operating system downloads, from the Bali Nebula™, the public certificate associated with
+ 1. The operating system downloads, from the cloud, the public certificate associated with
 the wearable device and uses it to validate the digital signature on the returned login request.
  1. If the signature is valid, and the user is authorized to have access to the device, the
 operating system unlocks the device.
@@ -57,7 +57,7 @@ the access request to be signed and the mobile key.
 away the private key.
  1. The wearable device returns the signed access request to the mobile device.
  1. The mobile device sends the signed access request to the smart lock.
- 1. The smart lock downloads, from the Bali Nebula™, the public certificate associated with the
+ 1. The smart lock downloads, from the cloud, the public certificate associated with the
 user's identity and uses it to validate the digital signature on the signed access request.
  1. If the signature is valid, and the user is authorized to have access to the door, the smart lock
 unlocks the door.
@@ -69,7 +69,7 @@ Passwords and [multi-factor authentication](https://en.wikipedia.org/wiki/Multi-
 (aka MFA) are still used extensively to log a user into a website from their browser.  But passwords
 and MFA devices are tedious to use and easily stolen.  Once again, the Wearable Identity System™
 comes to the rescue by allowing automatic login of a browser to secure websites that are integrated
-with the Bali Nebula™:
+with the public certificates that are published in the cloud:
  1. The user points their browser at a secure website.
  1. Their browser generates a login request containing the user's identity.
  1. The browser then sends a digital signing request to the wearable device including
@@ -79,7 +79,7 @@ the login request to be signed and the browser's mobile key.
 away the private key.
  1. The wearable device returns the signed login request to the browser.
  1. The browser sends the signed login request to the secure website.
- 1. The secure website downloads, from the Bali Nebula™, the public certificate associated with the
+ 1. The secure website downloads, from the cloud, the public certificate associated with the
 user's identity and uses it to validate the digital signature on the signed login request.
  1. If the signature is valid, and the user is authorized to have login to the website, the website
 returns a valid session cookie and the user is now logged in.
@@ -104,7 +104,7 @@ bank transaction to be signed and the mobile key.
 away the private key.
  1. The wearable device returns the signed bank transaction to the mobile device.
  1. The application running on the mobile device sends the signed bank transaction to the bank.
- 1. The bank downloads, from the Bali Nebula™, the public certificate associated with the user's
+ 1. The bank downloads, from the cloud, the public certificate associated with the user's
 account and uses it to validate the digital signature on the signed bank transaction.
  1. If the signature is valid, the bank performs the account transfer.
 
@@ -131,7 +131,7 @@ financial transaction to be signed and the mobile key.
 throws away the private key.
  1. The wearable device returns the signed financial transaction to the mobile device.
  1. The mobile device sends the signed financial transaction back to the merchant's terminal.
- 1. The merchant's terminal downloads, from the Bali Nebula™, the public certificate associated with
+ 1. The merchant's terminal downloads, from the cloud, the public certificate associated with
 the consumer's identity and uses it to validate the digital signature on the signed financial
 transaction.
  1. If the signature is valid, the merchant's terminal displays a "Transaction Complete" message and
@@ -152,7 +152,7 @@ legal document to be signed and the mobile key.
 away the private key.
  1. The wearable device returns the signed legal document to the mobile device.
  1. The mobile device sends the signed legal document back to the attorney.
- 1. The attorney downloads, from the Bali Nebula™, the public certificate associated with
+ 1. The attorney downloads, from the cloud, the public certificate associated with
 the client and uses it to validate the digital signature on the signed legal document.
  1. If the signature is valid, the attorney (and anyone else at a later date) considers the
 legal document to have been properly notarized by the client.

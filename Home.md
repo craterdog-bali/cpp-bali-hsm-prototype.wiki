@@ -8,7 +8,7 @@ proprietary technology.  If you are interested in experimenting with, or licensi
 please contact us at [craterdog@gmail.com](mailto:craterdog@gmail.com)._
 
 ### Welcome
-You have arrived at the Bali Nebula™
+You have arrived at the Crater Dog Technologies™
 [hardware security module](https://en.wikipedia.org/wiki/Hardware_security_module) (HSM) prototype
 project.  It is a working prototype of the **wearable** part of the Crater Dog Technologies™
 [Wearable Identity System™](https://craterdog.com/Identity.html).  This project provides C++ code
