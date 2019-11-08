@@ -48,8 +48,8 @@ To get started with this project you should do the following:
  corner to bring up the Serial Monitor.  You may need to set the "baud rate" to "115200" so that
  the output looks right.  You should see it output something like the following:
      ```
-     13:35:41.771 -> The ArmorD™ v1 Console
-     13:35:41.771 -> ----------------------
+     13:35:41.771 -> The ArmorD™ v1.1 Console
+     13:35:41.771 -> ------------------------
      13:35:41.771 ->
      13:35:41.771 -> Initializing the hardware security module (HSM)...
      13:35:41.771 -> Checking for a button...
