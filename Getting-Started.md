@@ -48,20 +48,19 @@ To get started with this project you should do the following:
  corner to bring up the Serial Monitor.  You may need to set the "baud rate" to "115200" so that
  the output looks right.  You should see it output something like the following:
      ```
-     13:35:41.771 -> The ArmorD™ v1.1 Console
-     13:35:41.771 -> ------------------------
-     13:35:41.771 ->
-     13:35:41.771 -> Initializing the hardware security module (HSM)...
-     13:35:41.771 -> Checking for a button...
-     13:35:46.833 -> The button is disabled.
-     13:35:46.833 -> Loading the state of the HSM...
-     13:35:46.833 -> Reading the state file...
-     13:35:46.833 -> The current state is: 1
-     13:35:46.833 -> Done.
-     13:35:46.833 ->
-     13:35:46.833 -> Initializing the bluetooth module...
-     13:35:46.833 -> Done.
-     13:35:46.833 ->
+     The ArmorD™ v1.1 Console
+     ------------------------
+     
+     Initializing the hardware security module (HSM)...
+     Checking for a button...
+     The button is disabled.
+     Loading the state of the HSM...
+     Reading the state file...
+     The current state is: 1
+     Done.
+     
+     Initializing the bluetooth module...
+     Done.
      ```
 
 Your ArmorD™ is now ready to receive connections from an HSM proxy running on a mobile device
