@@ -21,7 +21,7 @@ offered a [bounty](Hacking-Challenge) to the first person that can prove that th
 extract the private key from the ArmorD™ prototype.
 
 ### Overview
-[Public-private key cryptography](https://en.wikipedia.org/wiki/Public-key_cryptography) is used by
+[Public key cryptography](https://en.wikipedia.org/wiki/Public-key_cryptography) is used by
 computer systems everywhere to ensure that they are "who" they claim to be and to keep the
 communications with those systems confidential.  But the security of this approach depends on
 preventing the private key from being stolen.  For systems that are running in a physically secure
