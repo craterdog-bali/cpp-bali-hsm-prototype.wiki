@@ -14,7 +14,9 @@ project.  It is a working prototype of the **wearable** part of the Crater Dog T
 [Wearable Identity System™](https://craterdog.com/Identity.html).  This project provides C++ code
 that can be uploaded to an [Adafruit BLE nRF52 feather board](https://www.adafruit.com/product/3406)
 to create the **prototype** hardware security module (code named "ArmorD™").  A hardened production
-version of ArmorD™ could then be embedded in a wearable device like a ring, pendant or fob.
+version of ArmorD™ could then be embedded in a wearable device like a ring, pendant or fob.  We are
+so confident that the technology behind the prototype is secure and unhackable that we have offered
+a [bounty](Hacking-Challenge) to the first person that is able to extract the private key.
 
 ### Overview
 [Public-private key cryptography](https://en.wikipedia.org/wiki/Public-key_cryptography) is used by
