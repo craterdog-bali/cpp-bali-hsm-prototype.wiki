@@ -12,7 +12,8 @@ To get started with this project you should do the following:
  1. Purchase an [Adafruit BLE nRF52 Feather Board](https://www.adafruit.com/product/3406) from
  Adafruit.  Include in the order a rechargeable battery like the
  [Lithium Ion Polymer 3.7v 350mAh](https://www.adafruit.com/product/2750) which plugs into the
- board.
+ board. _Note: you can engage the battery by plugging it in half way.  If you plug it in until it
+ clips in it is hard to remove._
  1. Download and install, on your Mac or PC, the [Arduino IDE](https://www.arduino.cc/en/Main/Software).
  1. Clone this project on your computer by doing the following:
      ```
