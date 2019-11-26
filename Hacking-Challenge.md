@@ -25,8 +25,6 @@ attempt the hack.  Please provide the following information with this notificati
    * company or school affiliation (if any)
    * physical address (to mail the check to)
    * preferred method for contacting you (email address or phone number)
-   * an electronic copy of your signed [non-disclosure agreement](docs/legal/NDA.pdf) (NDA) with
-   Crater Dog Technologies™.
 1. Obtain an [Adafruit BLE nRF52 feather board](https://www.adafruit.com/product/3406) either by
 ordering one yourself or, if you are in the Denver/Boulder (Colorado) area, we can provide you with
 a loaner which must be returned after the attempt.  _The bounty is only valid if the hack occurs
@@ -66,7 +64,6 @@ There are a few test clients that can be used to make requests on the ArmorD™ 
 used as a template to write your own.
  * [a NodeJS based unit test](https://github.com/craterdog-bali/js-bali-hsm-proxy/blob/master/test/TestHSMProxy.js)
  * [a NodeJS based CLI](https://github.com/craterdog-bali/js-bali-hsm-proxy/blob/master/cli.js)
- * [a Swift based iPhone Test App](https://github.com/adalloul0928/Project-Zen)
 
 #### Additional Questions
 We want to help make you successful in your hacking attempt.  For any additional questions or
