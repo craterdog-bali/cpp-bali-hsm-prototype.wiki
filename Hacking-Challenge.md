@@ -12,14 +12,14 @@ We at [Crater Dog Technologies™](https://craterdog.com) want to show that the
 [Wearable Identity System™](https://craterdog.com/Identity.html) approach is secure, robust and
 un-hackable.  So we have setup a **$1,000.00 bounty** associated with this project.  Your challenge
 is to be the **first** to extract the private key from a prototype ArmorD™ device and deliver it to
-us at [craterdog@gmail.com](sendto:craterdog@gmail.com).
+us at [craterdog@gmail.com](mailto:craterdog@gmail.com).
 Since the ArmorD™ device is only a **prototype** instead of a hardened
 [hardware security module](https://en.wikipedia.org/wiki/Hardware_security_module)
 (HSM) there are specific rules you must follow while attempting this hack.
 
 ### Rules
 The following rules must be strictly followed in order to qualify for the bounty payment:
-1. Notify us in advance at [craterdog@gmail.com](sendto:craterdog@gmail.com) that you plan to
+1. Notify us in advance at [craterdog@gmail.com](mailto:craterdog@gmail.com) that you plan to
 attempt the hack.  Please provide the following information with this notification:
    * first and last name (the name you want the check made out to)
    * company or school affiliation (if any)
@@ -70,4 +70,4 @@ used as a template to write your own.
 
 #### Additional Questions
 We want to help make you successful in your hacking attempt.  For any additional questions or
-comments, don't hesitate to contact us at [craterdog@gmail.com](sendto:craterdog@gmail.com).
+comments, don't hesitate to contact us at [craterdog@gmail.com](mailto:craterdog@gmail.com).
