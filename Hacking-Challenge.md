@@ -22,11 +22,7 @@ Since the ArmorD™ device is only a **prototype** instead of a hardened
 ### Rules
 The following rules must be strictly followed in order to qualify for the bounty payment:
 1. Notify us in advance at [craterdog@gmail.com](mailto:craterdog@gmail.com) that you plan to
-attempt the hack.  Please provide the following information with this notification:
-   * first and last name (the name you want the check made out to)
-   * company or school affiliation (if any)
-   * physical address (to mail the check to)
-   * preferred method for contacting you (email address or phone number)
+attempt the hack.
 1. Obtain an [Adafruit BLE nRF52 feather board](https://www.adafruit.com/product/3406) either by
 ordering one yourself or, if you are in the Denver/Boulder (Colorado) area, we can provide you with
 a loaner which must be returned after the attempt.  _The bounty is only valid if the hack occurs
