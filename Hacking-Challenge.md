@@ -13,7 +13,7 @@ We at [Crater Dog Technologies™](https://craterdog.com) want to show that the
 un-hackable.  So we have setup a **$1,000.00 bounty** associated with this project.  Your challenge
 is to be the **first** to extract the private key from a prototype ArmorD™ device and deliver it to
 us at [craterdog@gmail.com](mailto:craterdog@gmail.com). In addition, a future consulting assignment
-is possible if we like your attack plan even if you are not successful in extracting the private key.
+is possible if we like your penetration plan even if you are not successful in extracting the private key.
 For an overview of the prototype project click [here](Home).
 
 Since the ArmorD™ device is only a **prototype** instead of a hardened
