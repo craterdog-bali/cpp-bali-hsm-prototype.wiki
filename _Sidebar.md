@@ -4,4 +4,3 @@
  * [ArmorD™ Protocol](ArmorD™-Protocol)
  * [Detailed Flows](Detailed-Flows)
  * [Example Applications](Example-Applications)
- * [Hacking Challenge](Hacking-Challenge)
