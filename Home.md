@@ -17,10 +17,6 @@ that can be uploaded to an [Adafruit BLE nRF52 feather board](https://www.adafru
 to create the **prototype** hardware security module (code named "ArmorD™").  A hardened production
 version of ArmorD™ could then be embedded in a wearable device like a ring, pendant or fob.
 
-We are so confident that the technology behind the prototype is secure and unhackable that we have
-offered a [bounty](Hacking-Challenge) to the first person that can prove that they were able to
-extract the private key from the ArmorD™ prototype.
-
 ### Overview
 [Public key cryptography](https://en.wikipedia.org/wiki/Public-key_cryptography) is used by
 computer systems everywhere to ensure that they are "who" they claim to be and to keep the
