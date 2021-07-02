@@ -52,7 +52,7 @@ To get started with this project you should do the following:
      ```
      The ArmorD™ v1.1 Console
      ------------------------
-     
+
      Initializing the hardware security module (HSM)...
      Checking for a button...
      The button is disabled.
@@ -60,7 +60,7 @@ To get started with this project you should do the following:
      Reading the state file...
      The current state is: 1
      Done.
-     
+
      Initializing the bluetooth module...
      Done.
      ```
